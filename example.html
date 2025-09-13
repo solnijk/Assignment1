@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>example_2220019김진솔</title>
+</head>
+
+<style>
+    html, body{
+        height: 100%;
+        margin: 0;    
+    }
+
+    body{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .div_header{
+        margin: 50px 600px 0px 300px;
+        flex-grow: 1;              
+    }
+
+    .div_footer{
+        padding: 20px;
+        padding-left: 300px;
+        background-color: #f8f9fa;
+    }
+
+    .div_box{
+        position: fixed;
+        bottom: 15px;
+        right: 15px;
+        width: 60px;
+        height: 45px;
+        background-color: #6610f2;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 5px;
+    }
+</style>
+
+<body>
+    <div class="div_header">
+        <h1>Sticky footer</h1>
+        Pin a footer to the bottom of the viewport in desktop browsers with this custom HTML and CSS.
+        <div style="margin-top: 20px;">
+        Use
+        <a href="https://getbootstrap.com/docs/5.3/examples/sticky-footer-navbar/">the sticky footer with a fixed navbar</a>
+        if need be, too.
+        </div>
+    </div>
+
+    <div class="div_box">
+        ☀︎ ▾
+    </div>
+
+    <footer class="div_footer">
+        Place sticky footer content here.
+    </footer>
+    
+</body>
+</html>
